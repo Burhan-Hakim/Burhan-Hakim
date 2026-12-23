@@ -1,38 +1,79 @@
-# Burhan Bashir Hakim
+<h1 align="center">Burhan Bashir Hakim</h1>
 
-**Cloud & DevOps Engineer** | Srinagar, India
+<p align="center">
+  <b>DevOps & Cloud Engineer</b><br>
+  <i>Building reliable cloud infrastructure, and testing it until it breaks, so it holds up when it matters.</i>
+</p>
 
-Electrical engineer moving into Cloud and DevOps, with about 3.5 years of full-time experience in regulated, client-facing roles (KYC/AML, ISO/JCI). I build infrastructure as code, automate delivery, and test it under load and deliberate failure.
+<p align="center">
+  <a href="https://www.linkedin.com/in/burhan-bashir-hakim-48a8a3225">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:burhanbash8@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/burhan-bashir-hakim-48a8a3225) | [Email](mailto:burhanbash8@gmail.com)
+---
 
-**Open to:** Cloud Engineer and DevOps Engineer roles (India, remote, international)
+## 👋 About Me
 
-## Projects
+I'm an electrical engineer who moved into cloud and DevOps. Before this, I worked in construction, global credential verification, and banking compliance. In each of those jobs, a small mistake could be expensive.
 
-| Project | What it shows | Stack |
-|---|---|---|
-| [flashsale-platform](https://github.com/Burhan-Hakim/flashsale-platform) | EKS cluster, secure CI pipeline with Trivy and OIDC, GitOps delivery, load test with 0 failed requests, bad-release recovery drill | Terraform, EKS, GitHub Actions, Argo CD, Prometheus, Grafana |
-| [analytics-k8s-deployment](https://github.com/Burhan-Hakim/analytics-k8s-deployment) | Self-managed 3-node Kubernetes cluster on EC2, per-commit builds, monthly release | Terraform, Ansible, Jenkins, Docker, kubeadm |
-| [devops-cicd-pipeline](https://github.com/Burhan-Hakim/devops-cicd-pipeline) | Jenkins master and two agents, webhook-triggered pipeline, production deploys only from master | Jenkins, Docker, Ansible, Git |
-| [retailcorp-aws-multi-tier-deployment](https://github.com/Burhan-Hakim/retailcorp-aws-multi-tier-deployment) | Highly available app behind a load balancer, Auto Scaling verified from 2 to 4 instances and back | EC2, RDS, ALB, Auto Scaling, CloudWatch |
-| [hospital-secure-reports-aws](https://github.com/Burhan-Hakim/hospital-secure-reports-aws) | Private SNS delivery through a VPC endpoint, least-privilege IAM | CloudFormation, VPC Endpoints, IAM, SNS |
-| [aws-multi-vpc-architecture](https://github.com/Burhan-Hakim/aws-multi-vpc-architecture) | Four-tier production VPC and development VPC with peering and layered network controls | VPC, NAT Gateway, Security Groups, NACLs |
+That taught me what I now care about most in engineering: get the details right, keep records other people can follow, and stay calm when something breaks.
 
-Each repository includes setup steps, screenshots, and notes on the failures I hit and how I fixed them. The AWS resources were torn down after testing to avoid cost, so there are no live demos.
+I moved into cloud to apply those habits to systems that have to keep running. I learn by building, and I build in the open.
 
-## Skills
+## 🧭 My Approach
 
-- **Cloud:** AWS (EC2, VPC, EKS, ECR, RDS, ALB, Auto Scaling, IAM, CloudWatch, SNS)
-- **Infrastructure as code:** Terraform, CloudFormation, Ansible
-- **CI/CD and GitOps:** Jenkins, GitHub Actions, Argo CD, Git
-- **Containers:** Docker, Kubernetes (EKS, kubeadm), Kustomize, Helm
-- **Monitoring and security:** Prometheus, Grafana, Alertmanager, Trivy, least-privilege IAM
-- **Systems:** Linux (Ubuntu), Bash, YAML
+- **Everything as code.** Infrastructure, pipelines, and configuration are written down, versioned, and reviewable, not clicked together in a console.
+- **Automate the path to production.** Code is tested, scanned, and deployed by a pipeline, with a rollback plan ready before release.
+- **Test it on purpose.** I load-test what I build, break it deliberately with bad releases and wrong settings, and fix what falls over.
+- **Secure by default.** Least-privilege access, private networking where possible, and no long-lived cloud keys.
+- **Document the lessons.** Each project I publish includes setup steps and an honest account of what went wrong and how I fixed it.
 
-## Education and certifications
+## 🎯 Areas I Work In
 
-- Advanced Certification in Cloud Computing & DevOps, iHUB DivyaSampark, IIT Roorkee, with Intellipaat (completed Nov 2026, final certificate pending)
-- Intellipaat course certificates: AWS Solutions Architect, AWS, DevOps, Python, Azure Administrator (AZ-103/AZ-104)
-- LFS101: Introduction to Linux, The Linux Foundation
-- B.Tech, Electrical Engineering, University of Kashmir
+| | |
+|---|---|
+| ☁️ **Cloud infrastructure** | Networking, compute, load balancing, autoscaling, and databases on AWS |
+| 🏗️ **Infrastructure as code** | Terraform, CloudFormation, and Ansible |
+| 🚢 **CI/CD and GitOps** | GitHub Actions, Jenkins, and Argo CD |
+| ☸️ **Containers and Kubernetes** | Docker, managed and self-managed clusters, health probes, scaling |
+| 📈 **Monitoring and reliability** | Metrics, dashboards, alerts, and failure drills |
+
+## 🛠️ Tools
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Argo CD](https://img.shields.io/badge/Argo%20CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+## 📌 My Work
+
+My strongest projects are pinned at the top of this profile. Each repo explains what it does, how to set it up, and what I learned along the way.
+
+I usually tear down cloud resources after testing to keep costs near zero. That means my repos are build records, not live demos.
+
+## 🎓 Background
+
+- **Advanced Certification in Cloud Computing & DevOps**, iHUB DivyaSampark, IIT Roorkee
+- **B.Tech in Electrical Engineering**, University of Kashmir
+- Earlier career in construction engineering, credential verification, and banking compliance
+
+## 🤝 Let's Talk
+
+I enjoy comparing notes with people who run real systems. If you work with Kubernetes, AWS, or delivery pipelines day to day, I'd like to hear what you'd do differently.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/burhan-bashir-hakim-48a8a3225">LinkedIn</a> ·
+  <a href="mailto:burhanbash8@gmail.com">Email</a>
+</p>
